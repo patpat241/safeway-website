@@ -1,0 +1,399 @@
+/*
+ * SAFEWAY responsive refinement layer
+ * Theme and component styles live in styles.css; page-wide breakpoints are grouped here.
+ */
+
+/* Tablet navigation, hero and two-column content */
+@media (max-width: 900px) {
+  .wrap,
+  .mobile-experience .wrap {
+    width: min(100% - 48px, var(--max));
+  }
+
+  .nav {
+    height: 68px;
+  }
+
+  .nav-inner {
+    gap: 16px;
+  }
+
+  .menu-button {
+    display: block;
+    flex: 0 0 44px;
+    order: 3;
+  }
+
+  .nav-cta {
+    display: none;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 24px;
+    right: 24px;
+    z-index: 2;
+    padding: 10px 20px 16px;
+    border: 1px solid #1b4266;
+    border-top: 0;
+    border-radius: 0 0 18px 18px;
+    background: rgba(9, 27, 51, .98);
+    box-shadow: 0 18px 35px #020817a8;
+  }
+
+  .nav-links.open {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2px;
+  }
+
+  .nav-links a {
+    padding: 12px 2px;
+  }
+
+  .nav-links a:after {
+    display: none;
+  }
+
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+
+  .hero-copy {
+    max-width: 720px;
+    padding: 12px 0 0;
+  }
+
+  .hero-art {
+    min-height: clamp(390px, 62vw, 530px);
+    margin: 0;
+    transform: none;
+  }
+
+  .hero-art .hero-dashboard-phone {
+    width: clamp(220px, 31vw, 285px);
+  }
+
+  .about-system-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+  }
+
+  .feature-grid-five {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .feature-grid-five .feature-card:nth-child(4),
+  .feature-grid-five .feature-card:nth-child(5) {
+    grid-column: auto;
+  }
+
+  .mobile-carousel {
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    gap: clamp(28px, 5vw, 54px);
+  }
+
+  .mobile-carousel-visual {
+    min-height: 500px;
+  }
+
+  .dashboard-carousel {
+    grid-template-columns: minmax(0, 1.25fr) minmax(260px, .75fr);
+    gap: 30px;
+  }
+
+  .resource-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .resource-card {
+    min-width: 0;
+    gap: 12px;
+    padding: 18px;
+  }
+
+  .resource-card > div {
+    min-width: 0;
+  }
+
+  .team-row {
+    align-items: flex-start;
+  }
+
+  .footer-grid {
+    grid-template-columns: minmax(0, 1.3fr) repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+}
+
+/* Compact tablet and phone layouts */
+@media (max-width: 760px) {
+  section {
+    padding: 72px 0;
+  }
+
+  .wrap,
+  .mobile-experience .wrap {
+    width: min(100% - 40px, var(--max));
+  }
+
+  .hero {
+    padding: 44px 0 58px;
+  }
+
+  .hero h1 {
+    font-size: clamp(44px, 9vw, 66px);
+  }
+
+  .hero-art {
+    min-height: clamp(380px, 66vw, 470px);
+  }
+
+  .steps {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+    margin-top: 34px;
+    border-top: 0;
+  }
+
+  .feature-grid-five {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .feature-grid-five .feature-card:last-child {
+    grid-column: 1 / -1;
+    width: 100%;
+    max-width: calc(50% - 8px);
+    justify-self: center;
+  }
+
+  .step {
+    min-width: 0;
+    padding: 22px 0 0;
+    border-top: 1px solid #1f4774;
+  }
+
+  .step:not(:last-child):after {
+    content: "↓";
+    top: 14px;
+    right: 4px;
+  }
+
+  .step-visual {
+    max-width: 520px;
+    margin-right: 0;
+  }
+
+  .mobile-carousel {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding-top: 0;
+  }
+
+  .mobile-carousel-visual {
+    min-height: 0;
+    padding: 12px 0 18px;
+  }
+
+  .carousel-phone {
+    width: min(66vw, 280px);
+  }
+
+  .carousel-copy,
+  .dashboard-carousel-copy {
+    width: 100%;
+    max-width: 680px;
+  }
+
+  .dashboard-carousel {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 26px;
+  }
+
+  .dashboard-carousel-visual {
+    width: 100%;
+  }
+
+  .team-row {
+    display: grid;
+    gap: 18px;
+  }
+
+  .closing-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Small phones */
+@media (max-width: 520px) {
+  .wrap,
+  .mobile-experience .wrap {
+    width: calc(100% - 32px);
+  }
+
+  section {
+    padding: 60px 0;
+  }
+
+  .nav-links {
+    left: 16px;
+    right: 16px;
+  }
+
+  .hero {
+    padding: 34px 0 44px;
+  }
+
+  .hero h1 {
+    font-size: clamp(40px, 11vw, 54px);
+    line-height: 1.04;
+  }
+
+  .hero-copy > p {
+    font-size: 15px;
+    line-height: 1.65;
+  }
+
+  .hero-actions {
+    gap: 10px;
+  }
+
+  .hero-actions .button {
+    width: 100%;
+  }
+
+  .hero-meta {
+    flex-wrap: wrap;
+    font-size: 11px;
+  }
+
+  .hero-art {
+    min-height: 370px;
+  }
+
+  .hero-art .hero-dashboard-phone {
+    width: min(62vw, 250px);
+  }
+
+  .hero .art-badge {
+    display: none;
+  }
+
+  .hero .art-badge {
+    padding: 8px 10px;
+    gap: 7px;
+    font-size: 9px;
+  }
+
+  .hero .art-badge .badge-icon {
+    width: 28px;
+    height: 28px;
+    flex-basis: 28px;
+    font-size: 15px;
+  }
+
+  .hero .art-badge small {
+    font-size: 9px;
+  }
+
+  .feature-grid-five {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .feature-grid-five .feature-card:last-child {
+    grid-column: 1 / -1;
+    max-width: calc(50% - 5px);
+  }
+
+  .feature-grid-five .feature-card {
+    min-height: 0;
+    padding: 18px 15px;
+  }
+
+  .feature-grid-five .feature-card h4 {
+    font-size: 15px;
+  }
+
+  .feature-grid-five .feature-card h3 {
+    font-size: 18px;
+  }
+
+  .feature-grid-five .feature-card p {
+    font-size: 12px;
+  }
+
+  .step-visual {
+    height: 168px;
+  }
+
+  .carousel-phone {
+    width: min(72vw, 260px);
+  }
+
+  .carousel-copy h3,
+  .dashboard-carousel-copy h3 {
+    font-size: clamp(28px, 8vw, 36px);
+  }
+
+  .carousel-points {
+    font-size: 12px;
+  }
+
+  .resource-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .resource-card {
+    padding: 15px;
+  }
+
+  .resource-card .button {
+    padding: 8px 10px;
+  }
+
+  .footer-bottom {
+    display: grid;
+    gap: 6px;
+  }
+}
+
+@media (max-width: 480px) {
+  .feature-grid-five {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .feature-grid-five .feature-card:last-child {
+    grid-column: auto;
+    max-width: none;
+  }
+}
+
+/* Narrowest screens: prevent crowding in the system diagram and footer. */
+@media (max-width: 380px) {
+  .feature-grid-five {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .footer-brand {
+    grid-column: auto;
+  }
+}
