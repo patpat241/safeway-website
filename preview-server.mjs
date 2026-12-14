@@ -7,6 +7,7 @@ const routes = new Map([
   ['/styles.css', 'styles.css'],
   ['/product-sections.css', 'product-sections.css'],
   ['/responsive.css', 'responsive.css'],
+  ['/contrast.css', 'contrast.css'],
   ['/app.js', 'app.js'],
   ...[
     'home.png',

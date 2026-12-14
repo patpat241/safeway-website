@@ -1067,7 +1067,7 @@ section {
 }
 .footer-grid {
   display:grid;
-  grid-template-columns:1.3fr 1fr 1fr;
+  grid-template-columns:1.3fr repeat(3,minmax(0,1fr));
   gap:35px;
   padding-bottom:35px
 }
@@ -1097,6 +1097,10 @@ section {
 }
 .footer-col a:hover {
   color:var(--lime)
+}
+.footer-contact a {
+  width:auto;
+  overflow-wrap:anywhere
 }
 .footer-bottom {
   display:flex;

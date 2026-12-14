@@ -15,6 +15,7 @@
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="product-sections.css">
   <link rel="stylesheet" href="responsive.css">
+  <link rel="stylesheet" href="contrast.css">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -53,32 +54,25 @@
           <span class="eyebrow">About SAFEWAY</span>
           <h2>Road awareness, from the phone to the bigger picture.</h2>
           <p>SAFEWAY brings camera-based hazard detection, driver alerts, GPS context, and trip records into one mobile experience. When records are available online, authorized administrators can review reports, sessions, mapped locations, and analytics.</p>
-          <div class="about-signals" aria-label="SAFEWAY system principles">
+          <div class="about-signals" role="group" aria-label="SAFEWAY system principles">
             <span><b>01</b> On-device detection</span>
             <span><b>02</b> Driver-first alerts</span>
             <span><b>03</b> Authorized review</span>
           </div>
           <p class="about-caveat">Detection results are estimates. SAFEWAY supports driver awareness; it does not replace driver responsibility or guarantee accident prevention.</p>
         </div>
-        <div class="system-flow" aria-label="SAFEWAY system overview">
-          <div class="system-flow-header"><span>SAFEWAY / SYSTEM MAP</span><span>THREE CONNECTED LAYERS</span></div>
-          <div class="system-flow-track">
-            <article class="system-node">
-              <div class="system-node-top"><span class="system-node-index">01</span><span class="system-node-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7.5h3l1.4-2h7.2l1.4 2h3A1.5 1.5 0 0 1 21.5 9v9a1.5 1.5 0 0 1-1.5 1.5H4A1.5 1.5 0 0 1 2.5 18V9A1.5 1.5 0 0 1 4 7.5Z"/><circle cx="12" cy="13" r="3.5"/></svg></span></div>
-              <div class="system-node-copy"><small>CAPTURE + DETECT</small><b>Driver app</b><span>Camera · alerts · trip record</span></div>
-            </article>
-            <i class="system-flow-link" aria-hidden="true"><svg viewBox="0 0 32 12"><path d="M1 6h27m-5-5 5 5-5 5"/></svg></i>
-            <article class="system-node">
-              <div class="system-node-top"><span class="system-node-index">02</span><span class="system-node-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M5 17h14"/><circle cx="12" cy="7" r="2.5"/><circle cx="8" cy="17" r="2.5"/></svg></span></div>
-              <div class="system-node-copy"><small>WHEN ONLINE</small><b>Available sync</b><span>Records move when connected</span></div>
-            </article>
-            <i class="system-flow-link" aria-hidden="true"><svg viewBox="0 0 32 12"><path d="M1 6h27m-5-5 5 5-5 5"/></svg></i>
-            <article class="system-node">
-              <div class="system-node-top"><span class="system-node-index">03</span><span class="system-node-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4M7 13l3-3 2 2 4-4"/></svg></span></div>
-              <div class="system-node-copy"><small>AUTHORIZED ACCESS</small><b>Admin review</b><span>Reports · maps · analytics</span></div>
-            </article>
+        <div class="about-visual" role="group" aria-label="SAFEWAY detects a pothole, records the observation, and makes it available for review">
+          <div class="about-visual-grid" aria-hidden="true"></div>
+          <div class="about-visual-label"><span></span> REAL-WORLD DETECTION</div>
+          <figure class="about-detection">
+            <div class="about-detection-top"><span>SAFEWAY / FIELD EVIDENCE</span><b>SAVED DETECTION</b></div>
+            <img src="assets/app-screenshots/alert-detail-new.png" alt="SAFEWAY alert detail showing a pothole detected and outlined on the road" loading="lazy" decoding="async">
+            <figcaption><span><b>POTHOLE</b><small>Detected road hazard</small></span><strong>HIGH</strong></figcaption>
+          </figure>
+          <div class="about-visual-flow" role="group" aria-label="Detection, driver alert, and authorized review">
+            <span><b>01</b> Detect</span><i aria-hidden="true"></i><span><b>02</b> Alert</span><i aria-hidden="true"></i><span><b>03</b> Review</span>
           </div>
-          <div class="system-flow-footer"><span><i></i> Mobile road-awareness system</span><span>LOCAL → CONNECTED → REVIEWED</span></div>
+          <div class="about-visual-caption"><span>CAMERA-BASED AWARENESS</span><span>LOCAL FIRST · REVIEW WHEN AVAILABLE</span></div>
         </div>
       </div>
     </section>
@@ -89,19 +83,59 @@
           <p class="section-intro">From an on-device observation to a record that can be reviewed, each part has a clear role.</p>
         </div>
         <div class="feature-grid feature-grid-five">
-          <article class="feature-card"><div class="feature-card-top"><div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7.5h3l1.4-2h7.2l1.4 2h3A1.5 1.5 0 0 1 21.5 9v9a1.5 1.5 0 0 1-1.5 1.5H4A1.5 1.5 0 0 1 2.5 18V9A1.5 1.5 0 0 1 4 7.5Z"/><circle cx="12" cy="13" r="3.5"/></svg></div><span class="feature-index">01 / DETECT</span></div><h3>On-device detection</h3><p>The foreground camera and TensorFlow Lite model estimate supported road observations on the phone.</p><span class="feature-linkline">CAMERA <i></i> MODEL</span></article>
-          <article class="feature-card"><div class="feature-card-top"><div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4"/><path d="M12 2v1"/></svg></div><span class="feature-index">02 / ALERT</span></div><h3>Driver awareness</h3><p>Eligible visual, voice, and vibration alerts add timely context when a supported hazard is detected.</p><span class="feature-linkline">VISUAL <i></i> VOICE <i></i> VIBRATION</span></article>
-          <article class="feature-card"><div class="feature-card-top"><div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div><span class="feature-index">03 / RECORD</span></div><h3>Trips and history</h3><p>Saved sessions bring together available trip measurements, detections, and alert details.</p><span class="feature-linkline">SESSION <i></i> HISTORY</span></article>
-          <article class="feature-card"><div class="feature-card-top"><div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></div><span class="feature-index">04 / SHARE</span></div><h3>Community reports</h3><p>Explore eligible shared hazards and their approximate locations through map and list views.</p><span class="feature-linkline">MAP <i></i> REPORTS</span></article>
-          <article class="feature-card"><div class="feature-card-top"><div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg></div><span class="feature-index">05 / REVIEW</span></div><h3>Admin review</h3><p>Authorized administrators can review available reports, sessions, maps, and analytics.</p><span class="feature-linkline">REPORTS <i></i> INSIGHTS</span></article>
+          <article class="feature-card">
+            <div class="feature-card-top">
+              <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 7.5h3l1.4-2h7.2l1.4 2h3A1.5 1.5 0 0 1 21.5 9v9a1.5 1.5 0 0 1-1.5 1.5H4A1.5 1.5 0 0 1 2.5 18V9A1.5 1.5 0 0 1 4 7.5Z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
+              <span class="feature-index">01 / DETECT</span>
+            </div>
+            <div class="feature-photo"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pothole_in_an_asphalt_pavement.jpg?width=700" alt="A pothole in an asphalt road" loading="lazy" decoding="async"></div><p class="feature-photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Pothole_in_an_asphalt_pavement.jpg" target="_blank" rel="noopener noreferrer">Frankie Fouganthin</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></p><h3>On-device detection</h3>
+            <p>The foreground camera and TensorFlow Lite model estimate supported road observations on the phone.</p>
+            <span class="feature-linkline">CAMERA <i></i> MODEL</span>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card-top">
+              <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4"/><path d="M12 2v1"/></svg></div>
+              <span class="feature-index">02 / ALERT</span>
+            </div>
+            <div class="feature-photo"><img src="https://images.unsplash.com/photo-1653171128213-fc44c44a987b?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Road view from a car" loading="lazy" decoding="async"></div><h3>Driver awareness</h3>
+            <p>Eligible visual, voice, and vibration alerts add timely context when a supported hazard is detected.</p>
+            <span class="feature-linkline">VISUAL <i></i> VOICE <i></i> VIBRATION</span>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card-top">
+              <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+              <span class="feature-index">03 / RECORD</span>
+            </div>
+            <div class="feature-photo"><img src="assets/app-screenshots/session-history-new.png" alt="SAFEWAY session history with recorded trips" loading="lazy" decoding="async"></div><h3>Trips and history</h3>
+            <p>Saved sessions bring together available trip measurements, detections, and alert details.</p>
+            <span class="feature-linkline">SESSION <i></i> HISTORY</span>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card-top">
+              <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+              <span class="feature-index">04 / SHARE</span>
+            </div>
+            <div class="feature-photo"><img src="https://images.unsplash.com/photo-1587573578274-184d5ccabfc3?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="A phone showing a map in an outdoor setting" loading="lazy" decoding="async"></div><h3>Community reports</h3>
+            <p>Explore eligible shared hazards and their approximate locations through map and list views.</p>
+            <span class="feature-linkline">MAP <i></i> REPORTS</span>
+          </article>
+          <article class="feature-card">
+            <div class="feature-card-top">
+              <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+              <span class="feature-index">05 / REVIEW</span>
+            </div>
+            <div class="feature-photo"><img src="assets/dashboard-screenshots/alerts-and-sessions.png" alt="SAFEWAY admin dashboard showing alerts and recorded sessions for review" loading="lazy" decoding="async"></div><h3>Admin review</h3>
+            <p>Authorized administrators can review available reports, sessions, maps, and analytics.</p>
+            <span class="feature-linkline">REPORTS <i></i> INSIGHTS</span>
+          </article>
         </div>
         <p class="feature-footnote"><strong>Designed for awareness.</strong> Detection results are estimates. Map coverage, alerts, sync, and review tools depend on permissions, connectivity, and deployment configuration.</p>
       </div>
     </section>
     <section class="workflow" id="how-it-works"><div class="wrap"><span class="eyebrow">A simple flow</span><h2>From the road to a clearer picture.</h2><p class="section-intro">SAFEWAY connects on device detection with trip records and a dashboard for authorized review.</p><div class="steps">
-      <article class="step"><span class="step-number">01 / DETECT</span><div class="step-visual step-visual-detect" aria-hidden="true"><svg viewBox="0 0 320 150" focusable="false"><path class="sketch-frame" d="M27 37V22h31M262 22h31v15M27 113v15h31m204 0h31v-15"/><path class="road-edge" d="M89 127 130 25m101 102L190 25"/><path class="road-line" d="m160 38-3 19m-4 23-3 17m-4 23-2 8"/><path class="detect-box" d="M114 72h94v51h-94z"/><path class="hazard-shape" d="M132 103c7-11 16-13 24-10 8-8 21-5 26 2 11-1 16 7 15 16h-65c-3-2-3-5 0-8z"/><circle class="scan-point" cx="161" cy="96" r="3"/><path class="scan-line" d="M33 55h42m171 42h41"/></svg><span class="visual-tag">CAMERA SCAN</span></div><h3>Notice supported observations</h3><p>The smartphone camera and on device model identify supported road observations during detection.</p></article>
-      <article class="step"><span class="step-number">02 / ALERT & RECORD</span><div class="step-visual step-visual-alert" aria-hidden="true"><div class="alert-visual-card"><span class="alert-visual-icon">!</span><div class="alert-visual-copy"><b>Hazard detected</b><i>High severity · nearby</i></div><span class="alert-visual-wave">⌁</span></div><div class="record-visual"><span></span><b>OBSERVATION SAVED</b><i>00:08</i></div><svg viewBox="0 0 320 150" focusable="false"><path class="signal-path" d="M22 113h45l12-20 13 34 15-56 14 72 15-38 14 8h42l10-13 12 17 14-4h82"/><path class="signal-tick" d="M30 132h260"/></svg><span class="visual-tag">ALERT + TRIP LOG</span></div><h3>Stay informed. Keep a record.</h3><p>The app provides eligible alerts and saves trip and observation records on the device.</p></article>
-      <article class="step"><span class="step-number">03 / REVIEW</span><div class="step-visual step-visual-review" aria-hidden="true"><div class="review-window"><div class="review-top"><span></span><span></span><span></span><b>SAFEWAY / REVIEW</b></div><div class="review-sidebar"></div><div class="review-stat stat-one"></div><div class="review-stat stat-two"></div><div class="review-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="review-map"><span></span><b>+</b></div></div><span class="visual-tag">AUTHORIZED DASHBOARD</span></div><h3>See the wider picture</h3><p>Eligible records can sync when online for authorized dashboard review and available analysis.</p></article>
+      <article class="step"><span class="step-number">01 / DETECT</span><div class="step-visual step-visual-detect" aria-hidden="true"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Pothole_in_the_street.jpg?width=1000" alt="" loading="lazy" decoding="async"><span class="visual-tag">CAMERA SCAN</span></div><p class="visual-credit">Road photo: <a href="https://commons.wikimedia.org/wiki/File:Pothole_in_the_street.jpg" target="_blank" rel="noopener noreferrer">State Farm</a> · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer">CC BY 2.0</a></p><h3>Notice supported observations</h3><p>The smartphone camera and on device model identify supported road observations during detection.</p></article>
+      <article class="step"><span class="step-number">02 / ALERT & RECORD</span><div class="step-visual step-visual-alert" aria-hidden="true"><img src="https://images.unsplash.com/photo-1581887605604-b1ec3bdac666?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="" loading="lazy" decoding="async"><span class="visual-tag">ALERT + TRIP LOG</span></div><h3>Stay informed. Keep a record.</h3><p>The app provides eligible alerts and saves trip and observation records on the device.</p></article>
+      <article class="step"><span class="step-number">03 / REVIEW</span><div class="step-visual step-visual-review" aria-hidden="true"><img src="https://images.unsplash.com/photo-1712904321974-d3724af75e49?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="" loading="lazy" decoding="async"><span class="visual-tag">AUTHORIZED DASHBOARD</span></div><h3>See the wider picture</h3><p>Eligible records can sync when online for authorized dashboard review and available analysis.</p></article>
     </div></div></section>
     <section class="preview mobile-showcase" id="preview">
       <div class="wrap">
@@ -111,7 +145,7 @@
             <div class="carousel-phone phone-stage"><div class="phone-screen-window"><img class="phone-image" src="assets/app-screenshots/home.png" width="1220" height="2712" alt="SAFEWAY driver dashboard showing road status and available speed information." loading="lazy" decoding="async" fetchpriority="low"></div></div>
           </div>
           <div class="carousel-copy" aria-live="polite" aria-atomic="true">
-            <span class="carousel-kicker">SCREEN <b data-slide-number>01</b> <i>/ 08</i></span>
+            <span class="carousel-kicker">SCREEN <b data-slide-number>01</b> <i>/ 09</i></span>
             <h3 data-slide-title>See the essentials at a glance.</h3>
             <p data-slide-description>The home screen provides an overview of the driver's current road status, available GPS speed information, configurable speed threshold, recent activity, and detection summary.</p>
             <ul class="carousel-points" data-slide-points><li>Road status and GPS speed, when available</li><li>Driver-set speed threshold</li><li>Recent activity and detection summary</li></ul>
@@ -126,22 +160,36 @@
         <div class="section-heading admin-heading"><span class="eyebrow">Administrator dashboard</span><h2>Road observations, ready to review.</h2><p>Explore the administrative tools that help authorized users review recorded observations, driving sessions, mapped locations, and available system analytics.</p></div>
         <div class="dashboard-carousel" data-carousel="dashboard" aria-roledescription="carousel" aria-label="SAFEWAY administrator dashboard screens">
           <div class="dashboard-carousel-visual" tabindex="0" role="group" aria-label="Dashboard screenshot. Use the left and right arrow keys, swipe, or scroll sideways to change screens."><div class="browser-frame"><div class="browser-chrome"><span></span><span></span><span></span><i>SAFEWAY ADMIN</i></div><img src="assets/dashboard-screenshots/analytics.png" width="1450" height="970" alt="SAFEWAY analytics page with detection statistics, severity distribution, and activity summaries." loading="lazy" decoding="async" fetchpriority="low" data-dashboard-image></div></div>
-          <div class="dashboard-carousel-copy" aria-live="polite" aria-atomic="true"><span class="carousel-kicker">DASHBOARD <b data-slide-number>01</b> <i>/ 04</i></span><h3 data-slide-title>Analytics</h3><p data-slide-description>The analytics page presents available detection statistics, severity distribution, recorded activity, and other system summaries.</p><div class="dashboard-carousel-controls"><div class="carousel-indicators" data-indicators aria-label="Choose a dashboard screen"></div></div><p class="carousel-hint">Swipe, use ← →, or scroll sideways to explore</p><a class="button" href="https://safeway-backend-1.onrender.com/dashboard/" target="_blank" rel="noopener noreferrer">Open admin dashboard <span class="arrow">↗</span></a><p class="admin-note">For authorized administrators. Internet connection required.</p></div>
+          <div class="dashboard-carousel-copy" aria-live="polite" aria-atomic="true"><span class="carousel-kicker">DASHBOARD <b data-slide-number>01</b> <i>/ 04</i></span><h3 data-slide-title>Analytics</h3><p data-slide-description>The analytics page presents available detection statistics, severity distribution, recorded activity, and other system summaries.</p><div class="dashboard-carousel-controls"><div class="carousel-indicators" data-indicators aria-label="Choose a dashboard screen"></div></div><p class="carousel-hint">Swipe, use ← →, or scroll sideways to explore</p><a class="button" href="https://safeway-admin-lime.vercel.app/login" target="_blank" rel="noopener noreferrer">Open admin dashboard <span class="arrow">↗</span></a><p class="admin-note">For authorized administrators. Internet connection required.</p></div>
         </div>
       </div>
     </section>
     <section class="resources" id="resources"><div class="wrap"><span class="eyebrow">Get started</span><h2>Take SAFEWAY for a closer look.</h2><p class="section-intro">Visit the live services or use the project resources once the official files are ready.</p><div class="resource-grid">
-      <article class="resource-card"><span class="resource-icon">↗</span><div><h3>Admin dashboard</h3><p>For authorized administrators</p></div><a class="button" href="https://safeway-backend-1.onrender.com/dashboard/" target="_blank" rel="noopener noreferrer">Open <span class="arrow">↗</span></a></article>
+      <article class="resource-card"><span class="resource-icon">↗</span><div><h3>Admin dashboard</h3><p>For authorized administrators</p></div><a class="button" href="https://safeway-admin-lime.vercel.app/login" target="_blank" rel="noopener noreferrer">Open <span class="arrow">↗</span></a></article>
       <article class="resource-card"><span class="resource-icon">⌘</span><div><h3>Live API service</h3><p>SAFEWAY backend service</p></div><a class="button outline" href="https://safeway-backend-1.onrender.com" target="_blank" rel="noopener noreferrer">Visit <span class="arrow">↗</span></a></article>
       <article class="resource-card"><span class="resource-icon">↓</span><div><h3>Android app (APK)</h3><p>Official installer not yet supplied</p></div><span class="button pending" aria-disabled="true">Coming soon</span></article>
       <article class="resource-card"><span class="resource-icon">▤</span><div><h3>User manual</h3><p>Official guide not yet supplied</p></div><span class="button pending" aria-disabled="true">Coming soon</span></article>
       <article class="resource-card"><span class="resource-icon">▷</span><div><h3>System demonstration</h3><p>Video link not yet supplied</p></div><span class="button pending" aria-disabled="true">Coming soon</span></article>
-      <article class="resource-card"><span class="resource-icon">⌁</span><div><h3>Installation instructions</h3><p>To be included with the official app release</p></div><span class="button pending" aria-disabled="true">Coming soon</span></article>
+      <article class="resource-card"><span class="resource-icon">⌁</span><div><h3>Installation instructions</h3><p>Install and set up the Android app</p></div><a class="button outline" href="#installation">Read guide <span class="arrow">↓</span></a></article>
     </div></div></section>
+    <section class="installation" id="installation">
+      <div class="wrap">
+        <div class="installation-heading"><span class="eyebrow">Android setup</span><h2>Install SAFEWAY and get started.</h2><p>Use the official signed APK when it is published. The installer is not available for download on this page yet.</p></div>
+        <div class="installation-grid">
+          <article class="installation-step"><span>01</span><div><h3>Get the official APK</h3><p>Download the SAFEWAY APK from the project’s official release link. Check that the file comes from the project team before opening it.</p></div></article>
+          <article class="installation-step"><span>02</span><div><h3>Install the app</h3><p>Open the downloaded APK and follow Android’s install prompts. If Android asks, allow your browser or file manager to install this app, then confirm installation. The prompt wording can vary by Android version.</p></div></article>
+          <article class="installation-step"><span>03</span><div><h3>Open SAFEWAY</h3><p>Tap <strong>Open</strong> when installation finishes, or find the SAFEWAY icon in your app drawer to launch it later.</p></div></article>
+          <article class="installation-step"><span>04</span><div><h3>Choose how to sign in</h3><p>Sign in with Google to use a registered account, or choose guest access. Creating a guest identity needs an internet connection, and guest access lasts 48 hours.</p></div></article>
+          <article class="installation-step"><span>05</span><div><h3>Allow camera and location</h3><p>Grant camera access and allow location while using the app. Keep SAFEWAY open in the foreground with usable GPS for live camera detection and location-based feedback.</p></div></article>
+          <article class="installation-step"><span>06</span><div><h3>Review your dashboard</h3><p>Check road status, speed information, alerts, and trip activity on the driver dashboard. Internet connectivity is needed for guest creation and for eligible records to sync; unsent records can remain on the device while pending.</p></div></article>
+        </div>
+        <p class="installation-note">Detection results are estimates. SAFEWAY supports driver awareness and does not replace careful driving or driver responsibility.</p>
+      </div>
+    </section>
     <section class="team" id="team"><div class="wrap team-row"><div><span class="eyebrow">The people behind SAFEWAY</span><h2>Built by a team with a road safety idea.</h2><div class="team-names"><span class="team-name">Patricia Cabelin</span><span class="team-name">Jelou Capumpue</span><span class="team-name">Aldren Luga</span></div><p class="team-footnote">Project team members. Individual roles are not listed.</p></div><p class="section-intro">SAFEWAY brings a mobile driver experience and an administrative view together to make recorded road observations easier to explore.</p></div></section>
     <section class="closing"><div class="wrap closing-inner"><div><h2>Every drive can bring a new perspective.</h2><p>Explore the features and discover how SAFEWAY brings road observations together.</p></div><a class="button light" href="#features">Explore SAFEWAY <span class="arrow">↑</span></a></div></section>
   </main>
-  <footer class="footer"><div class="wrap"><div class="footer-grid"><div class="footer-brand"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"><img src="assets/safeway-logo.png" alt=""></span> SAFEWAY</a><p class="footer-blurb">A computer vision based mobile road hazard detection and driver alert system, with a dashboard for authorized administrators.</p></div><div class="footer-col"><h3>Explore</h3><a href="#about">About SAFEWAY</a><a href="#features">Features</a><a href="#how-it-works">How it works</a><a href="#preview">App preview</a></div><div class="footer-col"><h3>Resources</h3><a href="#resources">Downloads and guides</a><a href="https://safeway-backend-1.onrender.com/dashboard/" target="_blank" rel="noopener noreferrer">Admin dashboard ↗</a><a href="https://safeway-backend-1.onrender.com" target="_blank" rel="noopener noreferrer">Live API ↗</a></div></div><div class="footer-bottom"><span>© <span id="year">2026</span> SAFEWAY project team</span><span>Stay attentive. SAFEWAY supports driver awareness; it does not replace driver responsibility.</span></div></div></footer>
+  <footer class="footer"><div class="wrap"><div class="footer-grid"><div class="footer-brand"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true"><img src="assets/safeway-logo.png" alt=""></span> SAFEWAY</a><p class="footer-blurb">A computer vision based mobile road hazard detection and driver alert system, with a dashboard for authorized administrators.</p></div><div class="footer-col"><h3>Explore</h3><a href="#about">About SAFEWAY</a><a href="#features">Features</a><a href="#how-it-works">How it works</a><a href="#preview">App preview</a></div><div class="footer-col"><h3>Resources</h3><a href="#resources">Downloads and guides</a><a href="#installation">Installation guide</a><a href="https://safeway-admin-lime.vercel.app/login" target="_blank" rel="noopener noreferrer">Admin dashboard ↗</a><a href="https://safeway-backend-1.onrender.com" target="_blank" rel="noopener noreferrer">Live API ↗</a></div><div class="footer-col footer-contact"><h3>Contact</h3><a href="mailto:cabelin.patriciamarie@dnsc.edu.ph">cabelin.patriciamarie@dnsc.edu.ph</a><a href="mailto:capumpue.jelou@dnsc.edu.ph">capumpue.jelou@dnsc.edu.ph</a><a href="mailto:luga.aldrenross@dnsc.edu.ph">luga.aldrenross@dnsc.edu.ph</a><a href="tel:+639081081656">+63 908 108 1656</a></div></div><div class="footer-bottom"><span>© <span id="year">2026</span> SAFEWAY project team</span><span>Stay attentive. SAFEWAY supports driver awareness; it does not replace driver responsibility.</span></div></div></footer>
   <script src="app.js" defer></script>
 </body>
 </html>

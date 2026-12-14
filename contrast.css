@@ -1,0 +1,236 @@
+/* Contrast pass for text and diagram details that sit on dark surfaces. */
+
+.hero-meta {
+  color: #bdcde1;
+}
+
+.hero-meta strong {
+  color: #f5f9ff;
+}
+
+.hero .art-badge {
+  border-color: #61dfff;
+  background: #07172cf5;
+  color: #ffffff;
+}
+
+.hero .art-badge small {
+  color: #c4d9ec;
+}
+
+.about-copy > p:not(.about-caveat) {
+  color: #d0dced;
+}
+
+.about-signals span {
+  border-color: #3b688d;
+  background: #0d2744;
+  color: #f0f7ff;
+}
+
+.about-signals b {
+  color: #7de8ff;
+}
+
+.about-system .about-caveat {
+  border-color: #48d7f3;
+  color: #b0c4dc;
+}
+
+.features .section-intro {
+  color: #c2d0e2;
+}
+
+.feature-grid-five .feature-card {
+  border-color: #3b5877;
+  background:
+    radial-gradient(circle at 100% 0%, #1d99c52b, transparent 42%),
+    linear-gradient(150deg, #172d49, #10213a 72%);
+}
+
+.feature-grid-five .feature-card:hover {
+  border-color: #74e6ff;
+}
+
+.feature-grid-five .feature-icon {
+  border-color: #58a9c9;
+  background: linear-gradient(145deg, #15516c, #10334e);
+  color: #8beaff;
+}
+
+.feature-grid-five .feature-photo {
+  height: 92px;
+  margin: -10px 0 18px;
+  overflow: hidden;
+  border: 1px solid #5ba7c46e;
+  border-radius: 12px 17px 12px 17px;
+  background: #10243c;
+}
+
+.feature-grid-five .feature-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: .92;
+}
+
+.feature-grid-five .feature-photo-credit {
+  margin: -11px 0 10px;
+  color: #aabed3;
+  font-size: 9px;
+  line-height: 1.35;
+}
+
+.feature-grid-five .feature-photo-credit a {
+  color: #b8efff;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.feature-index {
+  color: #b2c6dc;
+}
+
+.feature-grid-five .feature-card p {
+  color: #c6d3e3;
+}
+
+.feature-linkline {
+  color: #80e8ff;
+}
+
+.feature-footnote {
+  border-color: #3b5875;
+  border-left-color: #52daf5;
+  background: #102640;
+  color: #b6c8dc;
+}
+
+.feature-footnote strong {
+  color: #ffffff;
+}
+
+.step p {
+  color: #d1dced;
+}
+
+.step-number {
+  color: #75e5ff;
+}
+
+.step-visual {
+  border-color: #42749a;
+  background:
+    radial-gradient(ellipse at 50% 100%, #0a78b84a, transparent 65%),
+    linear-gradient(145deg, #102440, #0d1a30 70%);
+}
+
+.step-visual > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: .94;
+}
+
+.visual-credit {
+  margin: -11px 0 14px;
+  color: #aabed3;
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+.visual-credit a {
+  color: #b8efff;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.step-visual-detect > img {
+  object-position: 50% 66%;
+}
+
+.step-visual-alert > img {
+  object-position: 50% 55%;
+}
+
+.step-visual:after {
+  content: "";
+  position: absolute;
+  inset: 35% 0 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, transparent, #0614269c);
+}
+
+.visual-tag {
+  z-index: 1;
+  border-color: #4b9aba;
+  background: #07172cf5;
+  color: #a6efff;
+}
+
+.alert-visual-card {
+  border-color: #58d8f5;
+  background: linear-gradient(110deg, #153858, #102744);
+}
+
+.alert-visual-copy i,
+.record-visual {
+  color: #c0d8ec;
+}
+
+.review-window {
+  border-color: #54a3c5;
+  background: #10223a;
+}
+
+.review-top {
+  border-color: #3c688a;
+  background: #18334f;
+  color: #d2e7f4;
+}
+
+.review-sidebar {
+  border-color: #3b6987;
+  background: repeating-linear-gradient(180deg, #237baa 0 2px, transparent 2px 10px);
+}
+
+.review-stat {
+  border-color: #4c7a99;
+  background: linear-gradient(135deg, #1d4665, #122b45);
+}
+
+.review-chart {
+  border-color: #66b5d2;
+}
+
+.review-map {
+  border-color: #4b7e9d;
+  background:
+    linear-gradient(45deg, transparent 46%, #61a7c0 47% 49%, transparent 50%),
+    linear-gradient(-35deg, transparent 43%, #61a7c0 44% 46%, transparent 47%),
+    #142e49;
+}
+
+.carousel-hint {
+  color: #b7c9df;
+}
+
+.carousel-dot:before {
+  background: #8ca2bd;
+}
+
+.carousel-dot.active:before {
+  background: #38d5f5;
+  box-shadow: 0 0 13px #38d5f5a6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .feature-grid-five .feature-card,
+  .step-visual {
+    transition: none;
+  }
+}
